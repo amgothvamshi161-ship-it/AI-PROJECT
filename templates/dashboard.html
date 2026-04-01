@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="jarvis">
+
+    <h1>Jarvis AI</h1>
+
+    <p id="status">Idle</p>
+
+    <canvas id="wave"></canvas>
+
+    <button onclick="startListening()">🎤 Speak</button>
+
+    <p id="output"></p>
+
+</div>
+
+{% endblock %}

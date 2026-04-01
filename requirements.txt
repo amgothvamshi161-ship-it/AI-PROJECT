@@ -1,0 +1,9 @@
+flask
+flask_sqlalchemy
+werkzeug
+speechrecognition
+pyttsx3
+pyaudio
+requests
+googletrans==4.0.0-rc1
+openai

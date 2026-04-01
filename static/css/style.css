@@ -1,0 +1,72 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  text-align: center;
+}
+
+/* CONTAINER */
+.jarvis {
+  margin-top: 80px;
+}
+
+/* TITLE */
+h1 {
+  font-weight: 500;
+  font-size: 32px;
+}
+
+/* STATUS TEXT */
+#status {
+  margin: 10px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* WAVE */
+canvas {
+  margin-top: 20px;
+}
+
+/* BUTTON */
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* OUTPUT TEXT */
+#output {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 24px;
+  }
+}
+
+body {
+    background: black;
+    color: #00ffff;
+    font-family: Arial;
+    text-align: center;
+}
+
+#wave {
+    display: none;
+    margin-top: 20px;
+}
